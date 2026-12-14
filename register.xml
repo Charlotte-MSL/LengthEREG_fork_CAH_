@@ -12933,6 +12933,8 @@
 		<status>Dormant</status>
 		<loggable>false</loggable>
 		<traceable>false</traceable>
+		<calibrations/>
+		<maintenance></maintenance>
 		<alterations></alterations>
 		<firmware>
 			<version date="2002-11-01">Rev 11-01-02 (factory)</version>
